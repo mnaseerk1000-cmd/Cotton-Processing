@@ -1,0 +1,432 @@
+
+/* =========================================
+   1. GENERAL WEBSITE SETTINGS
+========================================= */
+
+/* Applies box-sizing to every element.
+   Makes width and height calculations easier. */
+* {
+    box-sizing: border-box;
+}
+
+/* Main website body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #26352d;
+    background: #f7f6f0;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   2. HEADER AND NAVIGATION
+========================================= */
+
+header {
+    background: #244c3a;
+    color: white;
+    padding: 14px 7%;
+
+    /* Keeps the header visible while scrolling */
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* Navigation layout */
+.nav {
+    display: flex;
+
+    /* Places logo on the left and links on the right */
+    justify-content: space-between;
+
+    /* Aligns elements vertically in the center */
+    align-items: center;
+
+    gap: 20px;
+
+    /* Allows elements to move to another line */
+    flex-wrap: wrap;
+}
+
+/* Logo and website name */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Website logo */
+.logo {
+    width: 42px;
+    height: 42px;
+    background: #fffaf0;
+    border-radius: 12px;
+
+    /* Centers the logo symbol */
+    display: grid;
+    place-items: center;
+
+    color: #244c3a;
+    font-size: 25px;
+}
+
+/* Navigation links */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+/* Changes link color when the mouse is over it */
+nav a:hover {
+    color: #e5c58a;
+}
+
+
+/* =========================================
+   3. HOME / HERO SECTION
+========================================= */
+
+.hero {
+    padding: 60px 7%;
+    background: linear-gradient(110deg, #e9efe5, #f8f1df);
+
+    /* Places text and cotton illustration side by side */
+    display: flex;
+
+    /* Adds space between both elements */
+    justify-content: space-between;
+
+    /* Aligns elements vertically */
+    align-items: center;
+
+    gap: 35px;
+}
+
+/* Controls the width of hero text */
+.hero-text {
+    max-width: 650px;
+}
+
+/* Main heading */
+h1 {
+    font-size: 42px;
+    line-height: 1.15;
+    color: #244c3a;
+    margin: 0 0 15px;
+}
+
+/* Other headings */
+h2 {
+    color: #244c3a;
+    margin-top: 0;
+}
+
+/* Hero paragraph */
+.hero p {
+    font-size: 18px;
+}
+
+/* Website buttons */
+.btn {
+    display: inline-block;
+    background: #bd8d43;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin: 8px 8px 0 0;
+}
+
+/* Button hover effect */
+.btn:hover {
+    background: #986d2e;
+}
+
+/* Cotton illustration */
+.cotton-art {
+    width: 250px;
+    min-width: 180px;
+    height: auto;
+}
+
+
+/* =========================================
+   4. GENERAL SECTIONS
+========================================= */
+
+section {
+    padding: 48px 7%;
+}
+
+/* White background for selected sections */
+.light {
+    background: white;
+}
+
+/* Controls introductory paragraph width */
+.intro {
+    max-width: 850px;
+}
+
+
+/* =========================================
+   5. CARDS AND FLEXBOX GRID
+========================================= */
+
+.grid {
+    display: flex;
+
+    /* Allows cards to move to the next row */
+    flex-wrap: wrap;
+
+    /* Adds space between cards */
+    gap: 18px;
+}
+
+/* General card styling */
+.card {
+    background: white;
+    border: 1px solid #e4e5dc;
+    border-radius: 12px;
+    padding: 20px;
+
+    /* Cards grow and shrink depending on available space.
+       220px is their preferred starting width. */
+    flex: 1 1 220px;
+
+    /* Adds a light shadow behind each card */
+    box-shadow: 0 3px 12px #2333220c;
+}
+
+/* Card headings */
+.card h3 {
+    color: #315e46;
+    margin-top: 5px;
+}
+
+/* Card numbers */
+.number {
+    color: #bd8d43;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Small green information labels */
+.tag {
+    display: inline-block;
+    background: #edf2e9;
+    color: #315e46;
+    border-radius: 20px;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   6. PROCESSING SECTION
+========================================= */
+
+.process-step {
+    flex: 1 1 150px;
+    text-align: center;
+}
+
+/* Circular processing icons */
+.process-icon {
+    font-size: 35px;
+    background: #f0f3eb;
+    border-radius: 50%;
+    width: 72px;
+    height: 72px;
+
+    /* Centers the emoji inside the circle */
+    display: grid;
+    place-items: center;
+
+    /* Automatically centers the circle */
+    margin: auto;
+}
+
+
+/* =========================================
+   7. TABLE DESIGN
+========================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+/* Table cells */
+th,
+td {
+    border: 1px solid #e1e4da;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Table heading */
+th {
+    background: #315e46;
+    color: white;
+}
+
+/* Space above price comparison heading */
+.table-heading {
+    margin-top: 30px;
+}
+
+
+/* =========================================
+   8. INFORMATION BOXES
+========================================= */
+
+.note {
+    background: #fff4dc;
+    border-left: 4px solid #bd8d43;
+    padding: 13px 16px;
+    border-radius: 5px;
+}
+
+
+/* =========================================
+   9. PRODUCT SECTION
+========================================= */
+
+.product {
+    display: flex;
+
+    /* Arranges product details vertically */
+    flex-direction: column;
+}
+
+/* Product image / illustration area */
+.product-art {
+    min-height: 115px;
+    background: #f4f1e6;
+
+    /* Centers the product emoji */
+    display: grid;
+    place-items: center;
+
+    border-radius: 9px;
+    font-size: 55px;
+}
+
+/* Product price */
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #315e46;
+}
+
+
+/* =========================================
+   10. CONTACT FORM
+========================================= */
+
+.contact-box {
+    background: #244c3a;
+    color: white;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+/* Contact heading */
+.contact-heading {
+    color: white;
+}
+
+/* Form input fields */
+input,
+textarea {
+    width: 100%;
+    padding: 11px;
+    margin: 7px 0 12px;
+    border: 1px solid #cdd5c9;
+    border-radius: 6px;
+    font: inherit;
+}
+
+/* Form submit button */
+button {
+    background: #bd8d43;
+    color: white;
+    border: 0;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: white;
+    background: #19382a;
+}
+
+/* Small additional information */
+.small {
+    font-size: 13px;
+    color: #66736a;
+}
+
+/* Footer text color */
+.footer-note {
+    font-size: 13px;
+    color: #d7e2d8;
+}
+
+
+/* =========================================
+   12. RESPONSIVE DESIGN
+========================================= */
+
+/* These CSS rules apply to screens that are
+   700px wide or smaller, such as mobile phones. */
+@media (max-width: 700px) {
+
+    .hero {
+
+        /* Changes the hero layout from horizontal
+           to vertical on smaller screens */
+        flex-direction: column;
+
+        text-align: center;
+        padding-top: 40px;
+    }
+
+    /* Makes the main heading smaller */
+    h1 {
+        font-size: 33px;
+    }
+
+    /* Navigation takes the full available width */
+    nav {
+        width: 100%;
+    }
+
+    /* Gives navigation links space on mobile */
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    /* Makes cotton illustration smaller */
+    .cotton-art {
+        width: 190px;
+    }
+
+}
